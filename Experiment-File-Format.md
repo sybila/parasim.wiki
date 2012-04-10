@@ -1,4 +1,4 @@
-## Main Model File
+## Main Experiment File
 
     sbml.file=<path>
     stl.file=<path>
