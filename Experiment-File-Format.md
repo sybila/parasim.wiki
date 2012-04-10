@@ -1,6 +1,6 @@
 ## Main Experiment File
 
-experiment.properties
+`experiment.properties`:
 
     sbml.file=<path>
     stl.file=<path>
