@@ -1,5 +1,7 @@
 ## Main Experiment File
 
+experiment.properties
+
     sbml.file=<path>
     stl.file=<path>
     space.initial.file=<path>
