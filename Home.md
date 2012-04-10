@@ -1,1 +1,4 @@
-Welcome to the parasim wiki!
+## For Users
+* [experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
+## For Developers
+* [build your own extension](https://github.com/sybila/parasim/wiki/New-Extension)
