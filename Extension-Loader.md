@@ -26,3 +26,7 @@ To provide loadable extension you have to put a special `org.sybila.parasim.core
                 `-- META-INF
                     `-- services
                         `-- org.sybila.parasim.core.LoadableExtension
+
+This special file should contain names of classes implementing `org.sybila.parasim.core.LoadableExtension` seperated by new line:
+
+    package org.sybila.parasim.myextension.MyExtension;
