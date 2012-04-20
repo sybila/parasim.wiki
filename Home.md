@@ -7,6 +7,11 @@
 ## Extensions
 
 ### Core Extensions
+* [Extension Loader](https://github.com/sybila/parasim/wiki/Extension-Loader)
+  * provides automatized loading of user defined extensions. 
+* [Descriptor Loader](https://github.com/sybila/parasim/wiki/Descriptor-Loader)
+  * provides automatized loading of configuration
+* [Service Factory](https://github.com/sybila/parasim/wiki/Service-Factory)
 
 ### Extensions for Computation
 
