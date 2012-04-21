@@ -21,9 +21,13 @@ The file is loaded to `org.sybila.parasim.core.extension.configuration.api.Paras
 
 This extension also provides an easy way to map Parasim configuration objects to your configuration beans. This functionality is provided by `org.sybila.parasim.core.extension.configuration.api.ExtensionDescriptorMapper` object.
 
+# Configuring through System Properties
+
+The configuration from XML file can be overridden by system properties. If you want use this functionality, you mast use dots in the property name (instead of camel case) and prefix `parasim.extensionname`. To override property `configProperty` from the example above use `parasim.extension.a.config.property`.
+
 # Events
 
-This extension fires `org.sybila.parasim.core.extension.configuration.api.event.ConfigurationLoaded`.
+This extension fires `org.sybila.parasim.core.extension.configuration.api.event.ConfigurationLoaded`. This event is fired before `org.sybila.parasim.core.event.ManagerStarted`, so extensions loaded by [Extension Loader](https://github.com/sybila/parasim/wiki/Extension-Loader) can't observe it.
 
 # Example
 
