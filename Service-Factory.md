@@ -29,7 +29,7 @@
     class ProvidingObject {
         @Provide(fresh=true)
         @CurrentTime
-        public TimeObject getTime() {
+        public TimeInterface getTime() {
            ...
         }
     }
