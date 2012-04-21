@@ -1,9 +1,9 @@
 ## For Users
-* [experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
+* [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
 
 ## For Developers
 * [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
-* [build your own extension](https://github.com/sybila/parasim/wiki/New-Extension)
+* [Build your own extension](https://github.com/sybila/parasim/wiki/New-Extension)
 
 ## Extensions
 
