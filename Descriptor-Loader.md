@@ -36,6 +36,11 @@ This extension fires `org.sybila.parasim.core.extension.configuration.api.event.
     public class ConfigurationBean {
         private Integer[] ports = new Integer[] {4444, 5555}; // WARNING: atomic types can't be used when array is needed
         private int timout = 10000;
+        private Color color;
+
+        public Color getColor() {
+            return color;
+        }
 
         public int getTimout() {
             return timout;
@@ -56,6 +61,9 @@ This extension fires `org.sybila.parasim.core.extension.configuration.api.event.
             if (timout <= 0) {
                 throw new IllegalStateException("The property [timout] has to be a positive number.");
             }
+            if (color == null) {
+                throw new IllegalStateException("The property [color] is not defined.");
+            }
         }
     }
 
@@ -69,6 +77,7 @@ This extension fires `org.sybila.parasim.core.extension.configuration.api.event.
                 <value>8081</value>
                 <value>8082</value>
             </property>
+            <property name="color">black</property>
         </extension>
     </parasim>
 
