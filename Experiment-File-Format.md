@@ -9,3 +9,4 @@
     simulation.precision.file=<path>
     density.sampling.file=<path>
     result.output.file=<path>
+    timeout=<timeout in milliseconds>
