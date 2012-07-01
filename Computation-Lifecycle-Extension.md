@@ -1,6 +1,6 @@
 ## Description
 
-The extension provides compuation container being able to manage execution of computations. The provided services are placed in `ApplicationScope`.
+The extension provides computation container being able to manage execution of computations. The provided services are placed in `ApplicationScope`.
 
 ## Maven Dependency
 
