@@ -2,7 +2,7 @@
 
 The extension can spawn new trajectories in the given space and check distance among the trajectories. The provided services are placed in `ApplicationScope`.
 
-## Maven dependency
+## Maven Dependency
 
     <dependency>
         <groupId>org.sybila.parasim.extension</groupId>
