@@ -27,7 +27,6 @@ Add the following code to `pom.xml` in your project:
     </repositories>
 
 ## Deployment
-
 You have to have access to `anna.fi.muni.cz` server (be a member of Sybila laboratory). Open `~/.m2/settings.xml` file (on Linux) or `C:\Documents and Settings\your username\.m2\settings.xml` (on Windows, the path can't contain space character). If the file doesn't exist, create it. Copy the following text to the `settings.xml` file:
 
     <servers>
@@ -35,7 +34,7 @@ You have to have access to `anna.fi.muni.cz` server (be a member of Sybila labor
             <id>sybila-maven-snapshots-ssh</id>
             <username>xpapous1</username>
             <filePermissions>664</filePermissions>
-            <privateKey>${user.home}/.ssh/id_rsa.misc</privateKey>
+            <privateKey>path to your private key</privateKey>
             <directoryPermissions>775</directoryPermissions>
         </server>
         <server>
@@ -49,7 +48,7 @@ You have to have access to `anna.fi.muni.cz` server (be a member of Sybila labor
             <id>sybila-site-ssh</id>
             <username>xpapous1</username>
             <filePermissions>664</filePermissions>
-            <privateKey>${user.home}/.ssh/id_rsa.misc</privateKey>
+            <privateKey>path to your private key</privateKey>
             <directoryPermissions>775</directoryPermissions>
         </server>
     </servers>
