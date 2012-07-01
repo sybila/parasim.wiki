@@ -19,4 +19,5 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 ### Extensions for Computation
  
  * [Computation Model](https://github.com/sybila/parasim/wiki/Computations) provides an easy way to execute your algorithm concurrently.
+
 ### Extensions for Visualisation
