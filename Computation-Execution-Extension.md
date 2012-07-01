@@ -31,4 +31,4 @@ The extension provides the following executors:
      * DistributedMemoryExecutor
      * SharedMemoryExecutor
 
-The executors shouldn't be called directly. See [Computation Lifecycle Extension](https://github.com/sybila/parasim/wiki/Computation-Lifecycle-Extension) for more information).
+The executors shouldn't be called directly. See [Computation Lifecycle Extension](https://github.com/sybila/parasim/wiki/Computation-Lifecycle-Extension) for more information.
