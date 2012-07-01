@@ -4,16 +4,26 @@ Add the following code to `pom.xml` in your project:
 
     <repositories>
         <repository>
-            <id>sybila-maven-http</id>
-            <url>http://sybila.fi.muni.cz/public/maven</url> 
+            <id>sybila-maven-snapshots-http</id>
+            <url>http://sybila.fi.muni.cz/public/maven/snapshots</url>
             <releases>
-                <enabled>true</enabled>
+                <enabled>false</enabled>
             </releases>
             <snapshots>
                 <updatePolicy>daily</updatePolicy>
                 <enabled>true</enabled>
-            </snapshots>        
-        </repository>      
+            </snapshots>
+        </repository>
+        <repository>
+            <id>sybila-maven-releases-http</id>
+            <url>http://sybila.fi.muni.cz/public/maven/releases</url>
+            <releases>
+                <enabled>true</enabled>
+            </releases>
+            <snapshots>
+                <enabled>false</enabled>
+            </snapshots>
+        </repository>
     </repositories>
 
 ## Deployment
@@ -22,17 +32,24 @@ You have to have access to `anna.fi.muni.cz` server (be a member of Sybila labor
 
     <servers>
         <server>
-            <id>sybila-maven-ssh</id>
-            <username>login to anna.fi.muni.cz</username>
+            <id>sybila-maven-snapshots-ssh</id>
+            <username>xpapous1</username>
             <filePermissions>664</filePermissions>
-            <privateKey>path to your private key</privateKey>
+            <privateKey>${user.home}/.ssh/id_rsa.misc</privateKey>
+            <directoryPermissions>775</directoryPermissions>
+        </server>
+        <server>
+            <id>sybila-maven-releases-ssh</id>
+            <username>xpapous1</username>
+            <filePermissions>664</filePermissions>
+            <privateKey>${user.home}/.ssh/id_rsa.misc</privateKey>
             <directoryPermissions>775</directoryPermissions>
         </server>
         <server>
             <id>sybila-site-ssh</id>
-            <username>login to anna.fi.muni.cz</username>
+            <username>xpapous1</username>
             <filePermissions>664</filePermissions>
-            <privateKey>path to your private key</privateKey>
+            <privateKey>${user.home}/.ssh/id_rsa.misc</privateKey>
             <directoryPermissions>775</directoryPermissions>
         </server>
     </servers>
