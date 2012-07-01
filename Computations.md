@@ -26,6 +26,8 @@ Now crate your own implementation of `Computation` interface, you can use `Abstr
         private Configuration configuration;
         @Inject
         private Service service;
+        @Inject
+        private ThreadId threadId;
 
         public MyComputation(Configuration configuration) {
             this.configuration = configuration;
