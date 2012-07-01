@@ -32,21 +32,21 @@ You have to have access to `anna.fi.muni.cz` server (be a member of Sybila labor
     <servers>
         <server>
             <id>sybila-maven-snapshots-ssh</id>
-            <username>xpapous1</username>
+            <username>login to anna.fi.muni.cz</username>
             <filePermissions>664</filePermissions>
             <privateKey>path to your private key</privateKey>
             <directoryPermissions>775</directoryPermissions>
         </server>
         <server>
             <id>sybila-maven-releases-ssh</id>
-            <username>xpapous1</username>
+            <username>login to anna.fi.muni.cz</username>
             <filePermissions>664</filePermissions>
-            <privateKey>${user.home}/.ssh/id_rsa.misc</privateKey>
+            <privateKey>path to your private key</privateKey>
             <directoryPermissions>775</directoryPermissions>
         </server>
         <server>
             <id>sybila-site-ssh</id>
-            <username>xpapous1</username>
+            <username>login to anna.fi.muni.cz</username>
             <filePermissions>664</filePermissions>
             <privateKey>path to your private key</privateKey>
             <directoryPermissions>775</directoryPermissions>
