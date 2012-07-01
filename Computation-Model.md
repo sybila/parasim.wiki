@@ -47,7 +47,7 @@ You can also use `@RunWith` annotation to specify whether your computation shoul
         // TODO
     }
 
-To run your computation instance use *Computation Lifecycle Extension*, *Computation Execution Extension*.  Add dependencies to your `pom.xml`:
+To run your computation instance use [Computation Lifecycle Extension](https://github.com/sybila/parasim/wiki/Computation-Lifecycle-Extension/), [Computation Execution Extension](https://github.com/sybila/parasim/wiki/Computation-Execution-Extension/).  Add dependencies to your `pom.xml`:
 
     <dependency>
         <groupId>org.sybila.parasim.extension</groupId>
