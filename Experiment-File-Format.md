@@ -103,6 +103,21 @@ Each space is defined as a product of real (floating point) intervals (i.e. it i
 ```xml
 <space xmlns="http://www.sybila.org/parasim/space">
     <dimension min="lower bound" max="upper bound"/>
-    <!-- repeat -->
+    <!-- another dimensions -->
 </space>
+```
+
+## Result File
+This file contains result of verification executed by parasim. It is referred to as `result.output.file` in the main experiment file, it is an XML file conforming to the following [schema](https://github.com/sybila/parasim/blob/master/model/verification/src/main/resources/verification_result.xsd).
+
+A result consists of individual points whose robustness was computed. Each point has its coordinates (in all dimensions) -- `X1`,...`Xn` and robustness value. The resulting format is:
+```xml
+<result xmlns="http://www.sybila.org/parasim/verification-result">
+    <point>
+        <dim><!-- coordinate in the first dimension --></dim>
+        <!-- coordinates in another dimensions -->
+        <robustness><!-- robustness value --></robusntess>
+    </point>
+    <!-- another points>
+</result>
 ```
