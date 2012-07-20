@@ -25,6 +25,19 @@ The formula itself is built inductively and enclosed in:
 ```
 
 ### Atomic Propositions
+Atomic propostitions are linear conditions over model variables in the format
+`C1*X1+...+Cn*Xn>B` where `C1`,...,`Cn`,`B` are real constants and `X1`,...,`Xn` are model variables (as defined in SBML file). Such atomic proposition is encoded:
+```xml
+<predicate>
+    <variable multiplier="C1"><!-- X1 name --></variable>
+    <!-- ... --> 
+    <variable multiplier="Cn"><!-- Xn name --></variable>
+    <greater/>
+    <value><!-- B --></value>
+</predicate>
+```
+
+In addition to `>` (`<greater/>`), `=` (`<equals/>`) and `<` (`<lesser/>`) relations are allowed.
 
 ### Boolean Operators
 * **and**
