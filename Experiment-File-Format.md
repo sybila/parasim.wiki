@@ -91,3 +91,18 @@ STL does not allow Next operator. Furthemore, each temporal operator has a time 
     <!-- formula -->
 </future>
 ```
+
+## Space File
+Space file defines a multi-dimensional space. There are two space files referred to in the main experiment file:
+* `space.initial.file`
+* `space.simulation.file`
+
+Both have the same format -- XML conforming to the following [schema](https://github.com/sybila/parasim/blob/master/model/space/src/main/resources/space.xsd).
+
+Each space is defined as a product of real (floating point) intervals (i.e. it is bounded in each dimension). The resulting format is:
+```xml
+<space xmlns="http://www.sybila.org/parasim/space">
+    <dimension min="lower bound" max="upper bound"/>
+    <!-- repeat -->
+</space>
+```
