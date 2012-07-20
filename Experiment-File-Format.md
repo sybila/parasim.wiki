@@ -15,7 +15,7 @@ This file contains path to all files constituting an experiment and other settin
 
 ## STL Formula File
 
-This file contains an STL formula whose robustness is computed. It is an XML file which conforms to the following [XML schema](https://github.com/sybila/parasim/blob/master/model/verification/src/main/resources/stl_formula.xsd).
+This file contains an STL formula whose robustness is computed. It is an XML file which conforms to the following [XML schema](https://github.com/sybila/parasim/blob/master/model/verification/src/main/resources/stl_formula.xsd). In the main experiment file it is referred to as `stl.file`.
 
 The formula itself is built inductively and enclosed in:
 ```xml
