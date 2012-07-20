@@ -10,3 +10,5 @@
     density.sampling.file=<path>
     result.output.file=<path>
     timeout=<number of milliseconds>
+
+Paths are always considered relative to the experiment file.
