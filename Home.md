@@ -1,4 +1,5 @@
 ## For Users
+* [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
 * [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
 
 ## For Developers
