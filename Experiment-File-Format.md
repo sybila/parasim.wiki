@@ -1,3 +1,5 @@
+For example experiments see the [experiments](https://github.com/sybila/parasim/tree/master/experiments) directory.
+
 ## Main Experiment File
 
 This file contains path to all files constituting an experiment and other settings. Paths are always considered relative to the experiment file.
@@ -110,7 +112,7 @@ Each space is defined as a product of real (floating point) intervals (i.e. it i
 ## Result File
 This file contains result of verification executed by parasim. It is referred to as `result.output.file` in the main experiment file, it is an XML file conforming to the following [schema](https://github.com/sybila/parasim/blob/master/model/verification/src/main/resources/verification_result.xsd).
 
-A result consists of individual points whose robustness was computed. Each point has its coordinates (in all dimensions) -- `X1`,...`Xn` and robustness value. The resulting format is:
+A result consists of individual points whose robustness was computed. Each point has its coordinates (in all dimensions) and robustness value. The resulting format is:
 ```xml
 <result xmlns="http://www.sybila.org/parasim/verification-result">
     <point>
