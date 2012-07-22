@@ -28,3 +28,4 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
  * [Verification](https://github.com/sybila/parasim/wiki/Computation-Verification-Extension)
 
 ### Extensions for Visualisation
+* [Swing Plotter](https://github.com/sybila/parasim/wiki/Swing-Plotter)
