@@ -34,7 +34,7 @@ Now crate your own implementation of `Computation` interface, you can use `Abstr
         }
 
         @Override
-        public MyResult compute() throws ComputationFailedException {
+        public MyResult call() throws ComputationFailedException {
             // TODO, e.g. service.run(configuration)
         }
     }
@@ -43,7 +43,7 @@ You can also use `@RunWith` annotation to specify whether your computation shoul
 
     @Override
     @RunWith(executor = SharedMemoryExecutor.class)
-    public MyResult compute() throws ComputationFailedException {
+    public MyResult call() throws ComputationFailedException {
         // TODO
     }
 
