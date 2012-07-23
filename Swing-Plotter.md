@@ -24,20 +24,17 @@ import org.sybila.parasim.model.ode.PointVariableMapping;
 import org.sybila.parasim.model.verification.result.VerificationResult;
 import org.sybila.parasim.visualisation.plot.api.PlotterFactory;
 import org.sybila.parasim.visualisation.plot.api.Plotter;
+import org.sybila.parasim.visualisation.plot.api.annotations.Strict;
 
 /* ... */
 
 public static void plotResult(Manager manager, VerificationResult result, OdeSystem system) {
     PointVariableMapping mapping = new OdeVariableMapping(system); //get variable mapping from ODE system
-    PlotterFactory factory = manager.resolve(PlotterFactory.class, Any.class, manager.getRootContext);
+    PlotterFactory factory = manager.resolve(PlotterFactory.class, Strict.class, manager.getRootContext);
     Plotter plotter = factory.getPlotter(result, mapping);
     plotter.plot();
 }
 ```
-
-Instead of using the `Any` annotation to obtain `PlotterFactory`, another two annotations may be used:
-* `org.sybila.parasim.visualisation.plot.api.annotations.Strict` which only plots points which are a result of verification.
-* `org.sybila.parasim.visualisation.plot.api.annotations.Filling` which tries to fill blank points according to robustness of their neighbourhood.
 
 ## Configuration
 
