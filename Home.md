@@ -6,6 +6,7 @@
 ## For Developers
 * [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
 * [Build your own extension](https://github.com/sybila/parasim/wiki/New-Extension)
+* [XML Import and Export](https://github.com/sybila/parasim/wiki/XML-Import-and-Export)
 
 ## Extensions
 
