@@ -15,9 +15,12 @@
 The most of these extensions are loaded before the manager starts (the `org.sybila.parasim.core.event.ManagerStarted` event is fired).
 
 * [Descriptor Loader](https://github.com/sybila/parasim/wiki/Descriptor-Loader) provides automatized loading of configuration
+* [Enrichment](https://github.com/sybila/parasim/wiki/Enrichment) provides an easy way to decorate your classes
 * [Extension Loader](https://github.com/sybila/parasim/wiki/Extension-Loader) provides automatized loading of user defined extensions. 
+* [Interceptors](https://github.com/sybila/parasim/wiki/Interceptors)
+* [Lifecycle](https://github.com/sybila/parasim/wiki/Lifecycle)
 * [Logging](https://github.com/sybila/parasim/wiki/Logging)
-* [Service Factory](https://github.com/sybila/parasim/wiki/Service-Factory) provides an easy way to inject instances to your objects
+* <del>[Service Factory](https://github.com/sybila/parasim/wiki/Service-Factory) provides an easy way to inject instances to your objects</del>
 
 ### Extensions for Computation
  
@@ -30,3 +33,6 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 
 ### Extensions for Visualisation
 * [Swing Plotter](https://github.com/sybila/parasim/wiki/Swing-Plotter)
+
+### Other Extensions
+* [Performence](https://github.com/sybila/parasim/wiki/Performence)
