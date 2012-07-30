@@ -22,4 +22,4 @@ This enricher bind fields annotated by [`@Provide`](https://github.com/sybila/pa
 
 #### Injecting Enricher
 
-This enricher tries to inject values resolved by the given context to the fields annotated [`@Inject`](https://github.com/sybila/parasim/blob/master/core/src/main/java/org/sybila/parasim/core/annotations/Inject.java) annotation to the given context.
+This enricher tries to inject values resolved by the given context to the fields annotated [`@Inject`](https://github.com/sybila/parasim/blob/master/core/src/main/java/org/sybila/parasim/core/annotations/Inject.java) annotation to the given context. It also tries to resolve method parameters.
