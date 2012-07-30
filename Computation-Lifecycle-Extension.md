@@ -12,4 +12,4 @@ The extension provides computation container being able to manage execution of c
 
 ## Usage
 
-`TODO`
+The usage is described in [Compuation Model](https://github.com/sybila/parasim/wiki/Computation-Model). You have to define type of the used executor by [`@RunWith`](https://github.com/sybila/parasim/blob/master/extensions/computation-lifecycle-api/src/main/java/org/sybila/parasim/computation/lifecycle/api/annotations/RunWith.java) annotation in the class definition level.
