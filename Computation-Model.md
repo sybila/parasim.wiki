@@ -6,7 +6,7 @@ To create a new computation add the following dependency to your `pom.xml`:
         <version>${parasim.version}</version>
     </dependency>
 
-Create a representation of the result produced by your computation. The result of the computation has to extend `Mergeable` interface and it's a goog practice define its type as an interface:
+Create a representation of the result produced by your computation. The result of the computation has to extend `Mergeable` interface and it's a good practice define its type as an interface:
 
     public interface MyResult extends Mergeable<MyResult> {
     }
