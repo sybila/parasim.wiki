@@ -12,4 +12,12 @@ The extension provides verification of simulated trajectories. The provided serv
 
 ## Usage
 
-`TODO`
+    public class MyClass {
+        @Inject
+        private STLVerifier verifier;
+    
+        public void main(DataBlock trajectories, Formula property) {
+            VerifiedDataBlock<Trajectory> verified = verifier.verify(trajectories, property);
+            ...
+        }
+    }
