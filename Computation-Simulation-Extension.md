@@ -12,4 +12,14 @@ The extension provides ODE simulation. The provided services are placed in `Appl
 
 ## Usage
 
-`TODO`
+    public class MyClass {
+        @Inject
+        private AdaptiveStepSimulator simulator;
+        @Inject
+        private AdaptiveStepConfiguration configuration;
+    
+        public void main(DataBlock trajectories) {
+            SimulatedDataBlock simulated = simulator.simulate(configuration, trajectories);
+            ...
+        }
+    }
