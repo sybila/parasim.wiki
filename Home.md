@@ -1,5 +1,3 @@
-![Parasim logo](https://raw.github.com/sybila/parasim/master/docs/images/parasim-text-small-2.png)
-
 ## For Users
 * [Build and install parasim](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim)
 * [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
@@ -38,3 +36,5 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 
 ### Other Extensions
 * [Performence](https://github.com/sybila/parasim/wiki/Performence)
+
+![Parasim logo](https://raw.github.com/sybila/parasim/master/docs/images/parasim-text-small-2.png)
