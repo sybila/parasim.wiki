@@ -20,6 +20,8 @@ For the experiment to run, files specified in paths have to exist and be correct
 
 The model itself is referenced as `sbml.file` and you can generate it using your favourite sbml editor.
 
+**When you have only SBML file containing model description, you may use convenience bash script** [`initialize-experiment.sh`](https://github.com/sybila/parasim/blob/master/initialize-experiment.sh) **to create an experiment from this file.** For invocation and options execute `initialize-experiment.sh -h`.
+
 ## STL Formula File
 
 This file contains an STL formula whose robustness is computed. It is an XML file which conforms to the following [XML schema](https://github.com/sybila/parasim/blob/master/model/verification/src/main/resources/stl_formula.xsd). In the main experiment file it is referred to as `stl.file`.
@@ -109,6 +111,7 @@ Both have the same format -- XML conforming to the following [schema](https://gi
 Each space is defined as a product of real (floating point) intervals (i.e. it is bounded in each dimension). The resulting format is:
 ```xml
 <space xmlns="http://www.sybila.org/parasim/space">
+    <time min="simulation start time" max="simulation end time"/><!-- this line is obligatory only for space.simulation.file -->
     <dimension min="lower bound" max="upper bound"/>
     <!-- another dimensions -->
 </space>
