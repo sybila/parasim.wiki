@@ -1,6 +1,6 @@
 ## Description
 
-The extension can spawn new trajectories in the given space and check distance among the trajectories. The provided services are placed in `ApplicationScope`.
+The extension can spawn new trajectories in the given space and check distance among the trajectories. The provided services are placed in `ComputationScope`.
 
 ## Maven Dependency
 
