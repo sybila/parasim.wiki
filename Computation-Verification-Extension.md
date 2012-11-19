@@ -1,6 +1,6 @@
 ## Description
 
-The extension provides verification of simulated trajectories. The provided services are placed in `ApplicationScope`, the configuration is placed in `ComputationScope`.
+The extension provides verification of simulated trajectories. The provided services are placed in `ApplicationScope`.
 
 ## Maven Dependency
 
