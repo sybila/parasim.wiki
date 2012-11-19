@@ -1,6 +1,6 @@
 ## Description
 
-The extension provides ODE simulation. The provided services are placed in `ApplicationScope`, the configuration is placed in `ComputationScope`.
+The extension provides ODE simulation. The provided services are placed in `ComputationInstanceScope`.
 
 ## Maven Dependency
 
