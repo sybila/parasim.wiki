@@ -112,8 +112,9 @@ Each space is defined as a product of real (floating point) intervals (i.e. it i
 ```xml
 <space xmlns="http://www.sybila.org/parasim/space">
     <time min="simulation start time" max="simulation end time"/><!-- this line is obligatory only for space.simulation.file -->
-    <dimension min="lower bound" max="upper bound"/>
-    <!-- another dimensions -->
+    <variable name="variable-name" min="lower bound" max="upper bound"/>
+    <parameter name="parameter-name" min="lower bound" max="upper bound"/>
+    <!-- other variables/parameters -->
 </space>
 ```
 
@@ -134,8 +135,9 @@ Density of initial condition sampling is set in `density.sapmling.file`, which i
 
 ```xml
 <initial-sampling xmlns="http://www.sybila.org/parasim/initial-sampling">
-    <dimension sampling="number of initial conditions for the first dimension"/>
-    <!-- another dimensions -->
+    <variable name="variable-name" sampling="number of initial conditions"/>
+    <parameter name="parameter-name" sampling="number of initial conditions"/>
+    <!-- other variables/parameters -->
 </initial-sampling>
 ```
 
