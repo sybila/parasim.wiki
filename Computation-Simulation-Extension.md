@@ -13,6 +13,13 @@ The extension provides ODE simulation. The provided services are placed in `Appl
 ## Usage
 
     public class MyClass {
+
+        @Provide
+        @SimulationSpace
+        private OrthogonalSpace simulationSpace;
+        @Provide
+        private PrecisionConfiguration precisionConfiguration;
+
         @Inject
         private AdaptiveStepSimulator simulator;
         @Inject
@@ -23,3 +30,10 @@ The extension provides ODE simulation. The provided services are placed in `Appl
             ...
         }
     }
+
+## Configuration
+
+| Property                          | Type                | 
+| ------                            | ------              |
+| odepkgFunction                    | [OdePkgEngineFactory](https://github.com/sybila/parasim/blob/master/extensions/computation-simulation-impl/src/main/java/org/sybila/parasim/computation/simulation/octave/OdePkgEngineFactory.java) |
+| lsodeIntegrationMethod            | [LsodeEngineFactory.IntegrationMethod](https://github.com/sybila/parasim/blob/master/extensions/computation-simulation-impl/src/main/java/org/sybila/parasim/computation/simulation/octave/LsodeEngineFactory.java): `adams`, **nonstiff**, `bdf`, `stiff` |
