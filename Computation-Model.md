@@ -1,3 +1,5 @@
+## Return Type
+
 To create a new computation add the following dependency to your `pom.xml`:
 
     <dependency>
@@ -18,6 +20,8 @@ And implementation:
             // TODO
         }
     }
+
+## Algorithm
 
 Now crate your own implementation of `Computation` interface, you can use `AbstractComputation` class. Use `@Provide` and `@Inject` annotations to communicate with the context:
 
@@ -47,6 +51,8 @@ You can also use `@RunWith` annotation to specify whether your computation shoul
         // TODO
     }
 
+## Run
+
 To run your computation instance use [Computation Lifecycle Extension](https://github.com/sybila/parasim/wiki/Computation-Lifecycle-Extension/), [Computation Execution Extension](https://github.com/sybila/parasim/wiki/Computation-Execution-Extension/).  Add dependencies to your `pom.xml`:
 
     <dependency>
@@ -70,3 +76,10 @@ You have to start `Manager` in your program and run your computation via `Comput
     Future<MyResult> result = container.compute(myComputationInstance);
     ...
     manager.shutdown();
+
+## Scopes
+
+There are two main scopes related to computation:
+
+* **Computation Scope** - shared among all computation instances in one shared memory
+* **Computation Instance Scope** - each computation instance has its scope
