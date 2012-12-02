@@ -5,4 +5,8 @@ Requirements:
 * octave (simulation framework is based on octave)
 * git (optional)
 
-Download parasim from [github repository](https://github.com/sybila/parasim) (either as a zip or through read-only git access). Build parasim using [`build-all.sh`](https://github.com/sybila/parasim/blob/master/build-all.sh) script. **Note:** Building of parasim does not require root privileges.
+Download parasim from [github repository](https://github.com/sybila/parasim) (either as a zip or through read-only git access). Build parasim using [`build-all.sh`](https://github.com/sybila/parasim/blob/master/build-all.sh) script:
+```
+./build-all.sh install
+```
+ **Note:** Building of parasim does not require root privileges.
