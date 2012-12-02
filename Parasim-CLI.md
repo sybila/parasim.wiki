@@ -1,4 +1,4 @@
-On unix-like operation systes parasim may be executed from command line using the [`parasim-cli.sh`](https://github.com/sybila/parasim/blob/master/parasim-cli.sh) script after [building it](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim).
+On unix-like operating systes parasim may be executed from command line using the [`parasim-cli.sh`](https://github.com/sybila/parasim/blob/master/parasim-cli.sh) script after [building it](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim).
 
 ## Command Line Options
 * `-v`, `--version` Print parasim version and exits.
