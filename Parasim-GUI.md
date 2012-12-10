@@ -23,7 +23,8 @@ Experiment is an executable analysis corresponding to experiment executed in [pa
 * **timeout** -- when running simulation exceeds timeout, it terminates.
 
 <h2>Project Manager</h2>
-Parasim GUI consists of project manager window and logger window. Logger window prints messages and keeps track of running simulation time. It is mostly non-interactive, as its main aim is to convey information to the user. Therefore, the key part of parasim gui is the project manager.
+Parasim GUI consists of project manager window and logger window. Logger window prints messages and keeps track of running simulation time. It is mostly non-interactive, as its main aim is to convey information to the user. Therefore, the key part of parasim gui is the project manager. Additionally, [projection plotter](https://github.com/sybila/parasim/wiki/Projection-Plotter) is displayed when an analysis finishes.
 
 <i>IMG of parasim when launched</i>
 <i>IMG of parasim with experiments</i>
+
