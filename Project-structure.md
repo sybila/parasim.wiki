@@ -1,0 +1,3 @@
+This page contains information on naming and placement conventions used by parasim GUI to store projects (see [Parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI) for more information on projects). As project management is usually handled by the gui, they are not needed to use parasim and are strictly a domain of advanced users.
+
+**Note:** Editing projects by means other than parasim gui may result into their illegibility by parasim gui.
