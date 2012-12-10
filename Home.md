@@ -3,6 +3,7 @@
 * [Use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
 * [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
 * [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
+* [Project naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure) (for advanced users only)
 
 ## For Developers
 * [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
