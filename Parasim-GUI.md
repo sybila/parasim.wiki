@@ -7,6 +7,12 @@ For user convenience, experiments are aggregated into projects. A project compri
 * **model** -- model file is asthe sumed to be the basis project and as such is presumed not to change during model analysis, therefore, it cannot be edited or managed by parasim GUI.
 * **properties** -- properties (STL formulae) are too complex to be edited by this simple GUI, therefore, it is used only to manage (i.e. add, rename and delete) properties associated with parasim project.
 
-**Note:** Parasim is not designed to edit model files, as there are several usable SBML editors. So far, model file may be edited (for its location see [naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure)), however, parasim GUI does not adjust configuration when model is changed, which may result in loss of project integrity when the number of variables (or parameters) is changed.
+**Note:** Parasim is not designed to edit model files, as there are several usable SBML editors. So far, model file may be edited (for its location see [naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure)), however, parasim GUI does not adjust configuration after the model change, which may result in loss of project integrity when the number of variables (or parameters) is altered.
 
-<h3>Experiments</h3>
+<h3>Simulation configuration</h3>
+Simulation configuration comprises settings which pertain to numeric simulation of the model, such as precision configuration. Generally, default settings should satisfy most needs, however, some tweaking may be necessary to obtain desired outcome. 
+
+<h3>Perturbation configuration</h3>
+Perturbation configuration is directly connected to robustness analysis. It specifies which variables/parameters should be perturbed, in which intervals and how may samples should be used for initial iteration.
+
+<h3>Experiment</h3>
