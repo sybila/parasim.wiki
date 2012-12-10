@@ -37,6 +37,10 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 ### Extensions for Visualisation
 * [Swing Plotter](https://github.com/sybila/parasim/wiki/Swing-Plotter)
 
+### GUI extensions
+* [Project Manager](https://github.com/sybila/parasim/wiki/Project-Manager-Extension)
+* [Progress Logger](https://github.com/sybila/parasim/wiki/Progress-Logger-Extension) provides window displaying messages.
+
 ### Other Extensions
 * [Performence](https://github.com/sybila/parasim/wiki/Performence)
 
