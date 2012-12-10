@@ -21,3 +21,5 @@ Perturbation configuration is directly connected to robustness analysis. It spec
 Experiment is an executable analysis corresponding to experiment executed in [parasim CLI](https://github.com/sybila/parasim/wiki/Parasim-CLI). It constitutes of simulation configuration, perturbation configuration (see above), property, analysis settings (timeout and iteration limit). Additionaly, it may contain annotation, i.e. a short description of experiment.
 * **iteration limit** -- limits precision of robustness analysis method. Generally, 10 should be more than sufficient.
 * **timeout** -- when running simulation exceeds timeout, it terminates.
+
+<h2>GUI Description</h2>
