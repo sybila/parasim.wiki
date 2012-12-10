@@ -7,6 +7,8 @@ For user convenience, experiments are aggregated into projects. A project compri
 * **model** -- model file is asthe sumed to be the basis project and as such is presumed not to change during model analysis, therefore, it cannot be edited or managed by parasim GUI.
 * **properties** -- properties (STL formulae) are too complex to be edited by this simple GUI, therefore, it is used only to manage (i.e. add, rename and delete) properties associated with parasim project.
 
+In a file system, a project always constitues a directory.
+
 **Note:** Parasim is not designed to edit model files, as there are several usable SBML editors. So far, model file may be edited (for its location see [naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure)), however, parasim GUI does not adjust configuration after the model change, which may result in loss of project integrity when the number of variables (or parameters) is altered.
 
 <h3>Simulation configuration</h3>
@@ -16,3 +18,6 @@ Simulation configuration comprises settings which pertain to numeric simulation 
 Perturbation configuration is directly connected to robustness analysis. It specifies which variables/parameters should be perturbed, in which intervals and how may samples should be used for initial iteration.
 
 <h3>Experiment</h3>
+Experiment is an executable analysis corresponding to experiment executed in [parasim CLI](https://github.com/sybila/parasim/wiki/Parasim-CLI). It constitutes of simulation configuration, perturbation configuration (see above), property, analysis settings (timeout and iteration limit). Additionaly, it may contain annotation, i.e. a short description of experiment.
+* **iteration limit** -- limits precision of robustness analysis method. Generally, 10 should be more than sufficient.
+* **timeout** -- when running simulation exceeds timeout, it terminates.
