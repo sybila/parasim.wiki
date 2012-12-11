@@ -25,6 +25,11 @@ Experiment is an executable analysis corresponding to experiment executed in [pa
 <h2>Project Manager</h2>
 Parasim GUI consists of project manager window and logger window. Logger window prints messages and keeps track of running simulation time. It is mostly non-interactive, as its main aim is to convey information to the user. Therefore, the key part of parasim gui is the project manager. Additionally, [projection plotter](https://github.com/sybila/parasim/wiki/Projection-Plotter) is displayed when an analysis finishes.
 
-<i>IMG of parasim when launched</i>
-<i>IMG of parasim with experiments</i>
+![(missing image)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/post-launch-small.png)
+
+<i>parasim right after launching</i>
+
+![(missing image)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/simulation-small.png)
+
+<i>parasim with running simulation</i>
 
