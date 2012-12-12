@@ -63,6 +63,14 @@ Simulation configuration panel is located at the bottom left corner of the proje
 
 ![(simulation configuration panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/simulations.png)
 
+Field names are self-explanatory and default values are sufficient in most cases. There are, however, several peculiarities.
+
+**Simulation start** and **simulation end** only affect what parts of simulation are displayed, simulation times are specified by used property.
+
+**Time step** and **maximum relative error** affect the simulation precision. Lowering these values should make the simulation more precise while increasing analysis time.
+
+The remaining values are specified for each model variable. **Maximum absolute error** need not be set in most cases. Minimum and maximum bounds on the variables limit "wild" behaviour of simulations -- when a trajectory exceeds this bounds, it is discarded.
+
 ### Perturbation configuration
 Perturbation configuration panel is located at the bottom right corner of the project manager window.
 
