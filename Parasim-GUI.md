@@ -96,3 +96,7 @@ For user convenience, formula specifying a property is displayed as a tooltip wh
 Experiments panel is located at the top left corner of the project manager window.
 
 ![(experiments panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/experiments.png)
+
+The field names are self-explanatory. **Property**, **Simulation configuration** and **Perturbation configuration** fields refer to the other configurations included in the project. They may be selected via the drop-down list. The ">>" button shows the selected configuration in corresponding configuration panel.
+
+The blank text area at the bottom of the panel contains experiment annotation -- a short description.
