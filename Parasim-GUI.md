@@ -50,10 +50,13 @@ Instances of one configuration type are managed via the name panel, which is loc
 Configuration name panel (red frame) at the bottom of perturbation configuration panel.
 
 The currently displayed (and edited) configuration is selected via the drop-down list. There also are several buttons to manage configurations.
-* **new** -- creates a new unnamed configuration, which is identical to the selected configuration.
-* **save/rename** -- when the current configuration is not named, it is saved as a named configuration. Otherwise, it is used to rename the current configuration.
-* **remove** -- removes current configuration.
-* **use** (optional) -- experiment refers to a simulation and perturbation configuration. This button may be used to select this configuration for the current experiment (as an alternate method to drop-down list).
+
+<table>
+<tr><td><b>new</b></td><td>Creates a new unnamed configuration, which is identical to the selected configuration.</td></tr>
+<tr><td><b>save/rename</b></th><td>when the current configuration is not named, it is saved as a named configuration. Otherwise, it is used to rename the current configuration.</td></tr>
+<tr><td><b>remove</b></td><td>Removes current configuration.</td></tr>
+<tr><td><b>use</b> (optional)</td><td>Experiment refers to a simulation and perturbation configuration. This button may be used to select this configuration for the current experiment (as an alternate method to drop-down list).</td></tr>
+</table>
 
 ### Simulation configuration
 Simulation configuration panel is located at the bottom left corner of the project manager window.
