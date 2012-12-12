@@ -27,12 +27,50 @@ Parasim GUI consists of project manager window and logger window. Logger window 
 
 ![(missing image)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/post-launch-small.png)
 
-<i>parasim right after launching</i>
+_parasim right after launching_
 
 ![(missing image)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/simulation-small.png)
 
-<i>parasim with running simulation</i>
+_parasim with running simulation_
 
 ### Project Creation and Loading
 After parasim is launched, only toolbar and menubar are visible in the project window. A project has to be created or loaded in order to display all manager components.
 
+To **load** a project, its directory has to be specified. Loading dialog checks whether the selected directory contains model file.
+
+To **create** a new project, a model file and an empty directory has to by specified. The alternate way is moving a model file to a new directory and then _open_ it (which, actually, is what project creator does).
+
+### Configuration Management
+A project consists of several types configurations: experiments, simulation configuration and perturbation configuration. There may be many instances of each configuration type, all of which are named. However, only one instance of each configuration type is displayed at a time.
+
+Instances of one configuration type are managed via the name panel, which is located at the bottom of given configuration panel.
+
+![(missing image)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/names.png)
+
+Configuration name panel (red frame) at the bottom of perturbation configuration panel.
+
+The currently displayed (and edited) configuration is selected via the drop-down list. There also are several buttons to manage configurations.
+* **new** -- creates a new unnamed configuration, which is identical to the selected configuration.
+* **save/rename** -- when the current configuration is not named, it is saved as a named configuration. Otherwise, it is used to rename the current configuration.
+* **remove** -- removes current configuration.
+* **use** (optional) -- experiment refers to a simulation and perturbation configuration. This button may be used to select this configuration for the current experiment (as an alternate method to drop-down list).
+
+### Simulation configuration
+Simulation configuration panel is located at the bottom left corner of the project manager window.
+
+![(simulation configuration panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/simulations.png)
+
+### Perturbation configuration
+Perturbation configuration panel is located at the bottom right corner of the project manager window.
+
+![(perturbation configuration panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/perturbations.png)
+
+### Properties
+Properties panel is located at the top right corner of the project manger window.
+
+![(properties panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/properties.png)
+
+### Experiments
+Experiments panel is located at the top left corner of the project manager window.
+
+![(experiments panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/experiments.png)
