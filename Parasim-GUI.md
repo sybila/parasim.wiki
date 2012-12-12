@@ -52,9 +52,9 @@ Configuration name panel (red frame) at the bottom of perturbation configuration
 The currently displayed (and edited) configuration is selected via the drop-down list. There also are several buttons to manage configurations.
 
 <table>
-<tr><td><b>new</b></td><td>Creates a new unnamed configuration, which is identical to the selected configuration.</td></tr>
-<tr><td><b>save/rename</b></th><td>when the current configuration is not named, it is saved as a named configuration. Otherwise, it is used to rename the current configuration.</td></tr>
-<tr><td><b>remove</b></td><td>Removes current configuration.</td></tr>
+<tr><td><b>new</b></td><td>Create a new unnamed configuration, which is identical to the selected configuration.</td></tr>
+<tr><td><b>save/rename</b></th><td>When the current configuration is not named, save it as a named configuration. Otherwise, rename the current configuration.</td></tr>
+<tr><td><b>remove</b></td><td>Remove current configuration.</td></tr>
 <tr><td><b>use</b> (optional)</td><td>Experiment refers to a simulation and perturbation configuration. This button may be used to select this configuration for the current experiment (as an alternate method to drop-down list).</td></tr>
 </table>
 
@@ -76,10 +76,21 @@ Perturbation configuration panel is located at the bottom right corner of the pr
 
 ![(perturbation configuration panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/perturbations.png)
 
+Whether a variable or parameter is perturbed is set using checkboxes at the bottom of the panel. When it is not perturbed, default value is used. Perturbed variables/parameters are shown at the top of the panel. For each perturbed variable/parameter, interval over which they are perturbed must be set, as well as number of initial samples (the robustness analysis algorithm will create more samples in the places where property satisfaction is uncertain.
+
 ### Properties
 Properties panel is located at the top right corner of the project manger window.
 
 ![(properties panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/properties.png)
+
+<table>
+<tr><td><b>Import</b></td><td>Import a new property from external file. This button will open an "import property" dialog.</td></tr>
+<tr><td><b>Remove</b></td><td>Remove selected property from this project.</td></tr>
+<tr><td><b>Rename</b></td><td>Change the name of selected property.</td></tr>
+<tr><td><b>Use</b></td><td>Use the selected property in current experiment.</td></tr>
+</table>
+
+For user convenience, formula specifying a property is displayed as a tooltip when mouse pointer hovers over the property.
 
 ### Experiments
 Experiments panel is located at the top left corner of the project manager window.
