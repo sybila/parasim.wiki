@@ -78,6 +78,8 @@ Perturbation configuration panel is located at the bottom right corner of the pr
 
 Whether a variable or parameter is perturbed is set using checkboxes at the bottom of the panel. When it is not perturbed, default value is used. Perturbed variables/parameters are shown at the top of the panel. For each perturbed variable/parameter, interval over which they are perturbed must be set, as well as number of initial samples (the robustness analysis algorithm will create more samples in the places where property satisfaction is uncertain.
 
+**Note:** With additional perturbed variables/parameters the analysis time increases greatly. Furthermore, results are more difficult to interpret (with the exception of global robustness value). 
+
 ### Properties
 Properties panel is located at the top right corner of the project manger window.
 
