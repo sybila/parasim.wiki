@@ -47,7 +47,7 @@ Instances of one configuration type are managed via the name panel, which is loc
 
 ![(missing image)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/names.png)
 
-Configuration name panel (red frame) at the bottom of perturbation configuration panel.
+_Configuration name panel (red frame) at the bottom of perturbation configuration panel._
 
 The currently displayed (and edited) configuration is selected via the drop-down list. There also are several buttons to manage configurations.
 
