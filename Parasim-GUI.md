@@ -105,3 +105,8 @@ The blank text area at the bottom of the panel contains experiment annotation --
 When current experiment (i.e. experiment shown in experiment panel) is complete, it may be launch using the **Launch Experiment** button in the toolbar. When existing experiment results are available, they may be displayed using **Show Last Results** button in the toolbar.
 
 **Note:** When experiment configuration or associated perturbation or simulation configurations are changed, the saved results may no longer correspond to the experiment. Therefore, it should be analysed anew.
+
+## See also
+* [Plotter used to display results](https://github.com/sybila/parasim/wiki/Projection-Plotter)
+* [Parasim CLI](https://github.com/sybila/parasim/wiki/Parasim-CLI)
+* [Project structure](https://github.com/sybila/parasim/wiki/Project-structure)
