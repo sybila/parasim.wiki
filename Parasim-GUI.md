@@ -110,5 +110,6 @@ When current experiment (i.e. experiment shown in experiment panel) is complete,
 
 ## See also
 * [Plotter used to display results](https://github.com/sybila/parasim/wiki/Projection-Plotter)
+* [Parasim GUI tutorial](https://github.com/sybila/parasim/wiki/Parasim-GUI-Tutorial)
 * [Parasim CLI](https://github.com/sybila/parasim/wiki/Parasim-CLI)
 * [Project structure](https://github.com/sybila/parasim/wiki/Project-structure)
