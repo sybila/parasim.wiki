@@ -42,9 +42,18 @@ When you hover over them, you may find out, what they mean (note, 5 is itial val
 | outbreak5   | `F[1,5](I>5)`  | sometime between 1 s and 5 s there are more than 5 infected  |
 | outbreakM50 | `F[1,5](I>50)` | sometime between 1 s and 5 s there are more than 50 infected |
 
-Select the first property and click "Use". It should appear in the "Experiment" panel (upper right corner of project manager window).
+Select the first property and click "Use". It should appear in the "Experiment" panel (upper right corner of project manager window). If it does not, we will correct it later.
 
 ## Create Simulation Configuration
+Next, let us have a look at the "Simulation" panel (lower left corner of the project manager window).
+
+![("Simulation" panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/05-simulation.png)
+
+The default values seem to be pretty decent. **Simulation Start** should generally be 0 and 100 s (1E2) for **Simulation End** should be ok too (note: the actual simulation length depends on used property). We do not know much about the model, so leave **Time Step** and **Maximal relative error" at 0.1 (1E-1). Should you need to simulate the model more precisely, you may change them later. The same goes for **Abs error** (maximum absolute error).
+
+Now, as for **Minimum** and **Maximum** bounds for each model variable (S, I, R), we note that there are 100 individuals in the model as a whole, none die and none are born. Therefore, the minima should be 0 and maxima 100.
+
+Click on "Save" button in the "Simulation" panel and choose a name for this configuration. Then click on "Use" button. This configuration should appear in the "Experiment" panel.
 
 ## Create Perturbation Configuration
 
