@@ -15,7 +15,7 @@ In a file system, a project always constitues a directory.
 Simulation configuration comprises settings which pertain to numeric simulation of the model, such as precision configuration. Generally, default settings should satisfy most needs, however, some tweaking may be necessary to obtain desired outcome. 
 
 ### Perturbation configuration
-Perturbation configuration is directly connected to robustness analysis. It specifies which variables/parameters should be perturbed, in which intervals and how may samples should be used for initial iteration.
+Perturbation configuration is directly connected to robustness analysis. It specifies which variables/parameters should be perturbed, and in which intervals.
 
 ### Experiment
 Experiment is an executable analysis corresponding to experiment executed in [parasim CLI](https://github.com/sybila/parasim/wiki/Parasim-CLI). It constitutes of simulation configuration, perturbation configuration (see above), property, analysis settings (timeout and iteration limit). Additionaly, it may contain annotation, i.e. a short description of experiment.
@@ -76,7 +76,7 @@ Perturbation configuration panel is located at the bottom right corner of the pr
 
 ![(perturbation configuration panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/project-manager/perturbations.png)
 
-Whether a variable or parameter is perturbed is set using checkboxes at the bottom of the panel. When it is not perturbed, default value is used. Perturbed variables/parameters are shown at the top of the panel. For each perturbed variable/parameter, interval over which they are perturbed must be set, as well as number of initial samples (the robustness analysis algorithm will create more samples in the places where property satisfaction is uncertain.
+Whether a variable or parameter is perturbed is set using checkboxes at the bottom of the panel. When it is not perturbed, default value is used. Perturbed variables/parameters are shown at the top of the panel. For each perturbed variable/parameter, interval over which they are perturbed must be set (robustness analysis algorithm will create as many samples as necessary in places where property satisfaction is uncertain).
 
 **Note:** With additional perturbed variables/parameters the analysis time increases greatly. Furthermore, results are more difficult to interpret (with the exception of global robustness value). 
 
