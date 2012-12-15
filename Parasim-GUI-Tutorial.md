@@ -56,8 +56,24 @@ Now, as for **Minimum** and **Maximum** bounds for each model variable (S, I, R)
 Click on "Save" button in the "Simulation" panel and choose a name for this configuration. Then click on "Use" button. This configuration should appear in the "Experiment" panel.
 
 ## Create Perturbation Configuration
+"Perturbation" panel is in the lower right corner of project manager window. It contains information on all model variables and parameters and is used to set perturbation interval for each of them.
+
+![("Perturbation" panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/06-perturbation.png)
+
+Now, the most interesting analysis is what happens when we change "infectivity" and "recovery" parameters. Therefore, click on the checkboxes adjacent to these parameters. At the top of the panel, four input boxes should appear. Select some appropriate values for perturbation intervals (around default values), for example [0.001,0.05] for infectivity and [0.01,0.5] for recovery.
+
+Save this configuration under the name the same way as simulation configuration and click "Use" for it to appear in the "Experiment" panel.
 
 ## Create Experiment
+The only thing left necessary to launch an analysis is an experiment configuration. See the "Experiment" panel (upper left corner of project manager window).
+
+![("Experiment" panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/07-experiment.png)
+
+The fields **Property**, **Simulation configuration** and **Perturbation configuration** should already contain values. If not, use check boxes to choose these. Now, we have to add two settings:
+* **Timeout** -- when analysis exceeds this time, it aborts. Two minutes should be more than enough for this model.
+* **Iteration limit** -- This field relates to analysis precision. Five is generally a good value.
+
+Now, save the experiment using "Save" button in the "Experiment" panel. It is ready to be launched.
 
 ## Launch Experiment
 
