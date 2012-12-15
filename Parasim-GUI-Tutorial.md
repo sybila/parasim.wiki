@@ -24,6 +24,20 @@ To perform an analysis, it is necessary to import properties and create configur
 
 ## Import Properties
 
+## Create Simulation Configuration
+
+## Create Perturbation Configuration
+
+## Create Experiment
+
+## Launch Experiment
+
+## Review Results
+
+## Create New Experiment
+
+## Open Existing Project
+
 ## See Also
 * [Parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
 * [Experiment File Format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
