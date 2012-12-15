@@ -11,7 +11,6 @@ This file contains path to all files constituting an experiment and other settin
     space.initial.file=<path>
     space.simulation.file=<path>
     simulation.precision.file=<path>
-    density.sampling.file=<path>
     result.output.file=<path>
     timeout.amount=<number of time units>
     timeout.unit=<seconds|minutes|hours|days>
@@ -130,19 +129,6 @@ The precision of simulation is set in `simulation.precision.file`. This is an XM
 ```
 
 Typically, maximum relative error is non-zero and maximum absolute errors are set to zero.
-
-## Sampling Density Settings
-Density of initial condition sampling is set in `density.sapmling.file`, which is an XML file comforming to the following [XML schema](https://github.com/sybila/parasim/blob/master/extensions/computation-density-api/src/main/resources/initial-sampling.xsd). It contains number of initial conditions for each dimensions, which are spread uniformly over initial space (see above).
-
-```xml
-<initial-sampling xmlns="http://www.sybila.org/parasim/initial-sampling">
-    <variable name="variable-name" sampling="number of initial conditions"/>
-    <parameter name="parameter-name" sampling="number of initial conditions"/>
-    <!-- other variables/parameters -->
-</initial-sampling>
-```
-
-Note: This is describes the initial sampling. Trajectories from more initial conditions may be simulated according to the verification algorithm.
 
 ## Result File
 This file contains result of verification executed by parasim. It is referred to as `result.output.file` in the main experiment file, it is an XML file conforming to the following [schema](https://github.com/sybila/parasim/blob/master/model/verification/src/main/resources/verification_result.xsd).
