@@ -69,7 +69,7 @@ The only thing left necessary to launch an analysis is an experiment configurati
 
 ![("Experiment" panel)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/07-experiment.png)
 
-The fields **Property**, **Simulation configuration** and **Perturbation configuration** should already contain values. If not, use check boxes to choose these. Now, we have to add two settings:
+The fields **Property**, **Simulation configuration** and **Perturbation configuration** should already contain values. If not, use drop-downs to choose these. Now, we have to add two settings:
 * **Timeout** -- when analysis exceeds this time, it aborts. Two minutes should be more than enough for this model.
 * **Iteration limit** -- This field relates to analysis precision. Five is generally a good value.
 
@@ -87,17 +87,27 @@ When an analysis is running, the logger window writes what happens and keeps tra
 ## Review Results
 When the analysis finishes, a plotter window should appear.
 
-![(plotter window)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/08-plotter.png)
+![(plotter window)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/09-plotter.png)
 
 There is an area which displays points in the perturbation space. The analysed property is valid in green points and invalid in red points. It also displays global robustness value (top of the plotter window).
 
-When the plotter window shows after the analysis terminates, it generally shows only one point. For better view of the results, use two checkboxes at the bottom of the window. You want them to select some of the variables or parameters you have perturbed. In this case, these are "infectivity" and "recovery".
+When the plotter window shows after the analysis terminates, it generally shows only one point. For better view of the results, use two drop-downs at the bottom of the window. You want them to select some of the variables or parameters you have perturbed. In this case, these are "infectivity" and "recovery".
 
 When you click a point in the graph, a simulation from this point should appear in a new window.
 
 ## Create Another Experiment
+This might have been the place to finish the tutorial. However, let us suppose we want to analyse the property "outbreakM50" as well. You might change the property the just-analysed experiment and analyse it anew. However, sometimes it might be better to keep older experiments.
+
+To create a new experiment, click the "New" button in the "Experiment" panel. Drop-down list above it should now display no name. However, values of various fields of "Experiment" panel have not changed. Now, change the value of "Property" field to "outbreakM50" and save this experiment.
+
+You may return to older experiments whenever you like using the drop-down in "Experiment" panel. It is also possible to have multiple perturbation and simulation configuration. You can manage these in the same way as experiments.
 
 ## Open Existing Project
+Project are opened using the open dialog. You may access it by the "Open" button in the toolbar (the one with folder icon), via menu ("Project -> Open") or by pressing "CTRL+O".
+
+![(open dialog)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/10-open.png)
+
+To open a project, you have to select its folder in the file chooser.
 
 ## See Also
 * [Parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
