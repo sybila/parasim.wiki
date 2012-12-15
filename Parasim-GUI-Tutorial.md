@@ -76,13 +76,30 @@ The fields **Property**, **Simulation configuration** and **Perturbation configu
 Now, save the experiment using "Save" button in the "Experiment" panel. It is ready to be launched.
 
 ## Launch Experiment
+**Launch Experiment** button in the toolbar should be available. Click it. A dialog should ask you whether you want to save the project (which we haven't saved since). It is generally a good idea to save your projects before launching an analysis. During analysis, parasim may communicate with external programs which may cause it to fall.
+
+Messages now should appear in the logger window.
+
+![(logger window with messages)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/08-logger.png)
+
+When an analysis is running, the logger window writes what happens and keeps track of how long it has been running. You may assume that as long as the timer keeps incrementing, the analysis is running. You may not understand most of the messages appearing in the window, but they may help you track the analysis progress.
 
 ## Review Results
+When the analysis finishes, a plotter window should appear.
 
-## Create New Experiment
+![(plotter window)](https://raw.github.com/sybila/parasim/master/docs/screenshots/tutorial/08-plotter.png)
+
+There is an area which displays points in the perturbation space. The analysed property is valid in green points and invalid in red points. It also displays global robustness value (top of the plotter window).
+
+When the plotter window shows after the analysis terminates, it generally shows only one point. For better view of the results, use two checkboxes at the bottom of the window. You want them to select some of the variables or parameters you have perturbed. In this case, these are "infectivity" and "recovery".
+
+When you click a point in the graph, a simulation from this point should appear in a new window.
+
+## Create Another Experiment
 
 ## Open Existing Project
 
 ## See Also
 * [Parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
+* [Plotter window](https://github.com/sybila/parasim/wiki/Projection-Plotter)
 * [Experiment File Format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
