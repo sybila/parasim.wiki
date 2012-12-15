@@ -1,6 +1,7 @@
 ## For Users
 * [Build and install parasim](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim)
 * [Use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
+* [Learn to use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI-Tutorial)
 * [Browse analysis results using projection plotter](https://github.com/sybila/parasim/wiki/Projection-Plotter)
 * [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
 * [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
