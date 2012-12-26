@@ -1,5 +1,13 @@
 Parasim is a tool for robustness analysis. Given a SBML model, a property and perturbation set, it computes the robustness of model over the perturbation set with respect to the property. Perturbation set consists of intervals over model parameters and initial variable values. Properties are entered in the form of signal temporal logic formulae.
 
+## Downloads
+
+| Version     | Changelog    | Downloads      |
+| ------      | ------       | ------         |
+| 1.0.0.Final | [changelog] (https://github.com/sybila/parasim/issues?milestone=3&page=1&state=closed) | [Parasim CLI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-cli/1.0.0.Final/parasim-cli-1.0.0.Final-dist.jar), [Parasim GUI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-gui/1.0.0.Final/parasim-gui-1.0.0.Final-dist.jar) |
+| 1.0.0.M4 | [changelog] (https://github.com/sybila/parasim/issues?milestone=6&page=1&state=closed) | [Parasim CLI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-cli/1.0.0.M4/parasim-cli-1.0.0.M4-dist.jar), [Parasim GUI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-gui/1.0.0.M4/parasim-gui-1.0.0.M4-dist.jar) |
+| 1.0.0.M3 | [changelog] (https://github.com/sybila/parasim/issues?milestone=2&page=1&state=closed) | [Parasim CLI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-cli/1.0.0.M3/parasim-cli-1.0.0.M3-dist.jar) |
+
 ## For Users
 * [Build and install parasim](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim)
 * [Use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
