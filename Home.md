@@ -1,5 +1,7 @@
 Parasim is a tool for robustness analysis. Given a SBML model, a property and perturbation set, it computes the robustness of model over the perturbation set with respect to the property. Perturbation set consists of intervals over model parameters and initial variable values. Properties are entered in the form of signal temporal logic formulae.
 
+For more information about principles behind this tool see [Bibliography](https://github.com/sybila/parasim/wiki/bibliography).
+
 ## Downloads
 
 | Version     | Changelog    | Downloads      |
@@ -13,10 +15,11 @@ Parasim is a tool for robustness analysis. Given a SBML model, a property and pe
 * [Use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
 * [Learn to use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI-Tutorial)
 * [Browse analysis results using projection plotter](https://github.com/sybila/parasim/wiki/Projection-Plotter)
+
 ### Advanced Topics
 * [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
 * [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
-* [Project naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure) (for advanced users only)
+* [Project naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure)
 
 ## For Developers
 * [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
