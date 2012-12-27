@@ -1,6 +1,6 @@
 Parasim provides an alternate interface to experiments management (via file system and text editor) and analysis (see [Parasim CLI](https://github.com/sybila/parasim/wiki/Parasim-CLI)) in the form of swing application. This application has one very important feature: Experiments created using its project manager are fully compatible with parasim CLI, i.e. it is possible to create experiments using parasim GUI and execute them in batch using parasim CLI (note: reverse may not apply unless certain [naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure) are maintained).
 
-On unix-like operating systems parasim may be executed using the [`parasim-gui.sh`](https://github.com/sybila/parasim/blob/master/parasim-gui.sh) script (parasim has to be [built](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim)).
+To launch parasim GUI, download the latest release from the [home page](https://github.com/sybila/parasim/wiki) and launch it in java. Parasim needs [GNU Octave](http://www.gnu.org/software/octave/) to run analysis.
 
 ## Projects
 For user convenience, experiments are aggregated into projects. A project comprises a single model and a collection of experiments, properties and configurations associated with this model. Parasim GUI may be used to manage and edit all project components, with two exceptions:
