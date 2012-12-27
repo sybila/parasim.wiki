@@ -1,4 +1,4 @@
-On unix-like operating systems parasim may be executed from command line using the [`parasim-cli.sh`](https://github.com/sybila/parasim/blob/master/parasim-cli.sh) script after [building it](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim).
+To launch parasim CLI, download the latest release from the [home page](https://github.com/sybila/parasim/wiki) and launch it in java. Parasim needs [GNU Octave](http://www.gnu.org/software/octave/) to run analysis.
 
 ## Command Line Options
 * `-v`, `--version` Print parasim version and exits.
