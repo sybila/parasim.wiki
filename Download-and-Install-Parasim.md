@@ -10,3 +10,7 @@ Download parasim from [github repository](https://github.com/sybila/parasim) (ei
 ./build-all.sh install
 ```
  **Note:** Building of parasim does not require root privileges.
+
+Afterwards, parasim may be launched using convenience scripts:
+* [`parasim-gui.sh`](https://github.com/sybila/parasim/blob/master/parasim-gui.sh) for GUI session
+* [`parasim-cli.sh`](https://github.com/sybila/parasim/blob/master/parasim-cli.sh) for CLI
