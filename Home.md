@@ -2,6 +2,8 @@ Parasim is a tool for robustness analysis. Given a SBML model, a property and pe
 
 For more information about principles behind this tool see [Bibliography](https://github.com/sybila/parasim/wiki/bibliography).
 
+![(Parasim GUI screenshot)](https://raw.github.com/sybila/parasim/master/docs/screenshots/parasim-small.png)
+
 ## Downloads
 
 | Version     | Changelog    | Downloads      |
