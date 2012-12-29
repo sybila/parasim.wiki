@@ -20,4 +20,4 @@ There are several sample [experiments](https://github.com/sybila/parasim/tree/ma
 * [**SIR-vital**](https://github.com/sybila/parasim/tree/master/experiments/SIR-vital) -- epidemiologic SIR model with vital dynamics with constant non-specific death rates introduced in Kermack 1933.
 * [**angiogenesis**](https://github.com/sybila/parasim/tree/master/experiments/angiogenesis) -- see Karagiannis 2004
 * [**lorenz84**](https://github.com/sybila/parasim/tree/master/experiments/lorenz84) -- Lorenz system (see Lorenz2010)
-* [**lotkav**](https://github.com/sybila/parasim/tree/master/experiments/lotkav) -- Lotka-Volterra predator-prey model -- see Lotka 1925 and Volterra 1926.
+* [**lotkav**](https://github.com/sybila/parasim/tree/master/experiments/lotkav) -- Lotka-Volterra predator-prey model introduced in Lotka 1925 and Volterra 1926.
