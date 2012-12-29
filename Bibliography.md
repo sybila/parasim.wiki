@@ -7,5 +7,10 @@ For property specification, parasim uses _signal temporal logic_ defined in [Mal
 ## Related Tools
 There are several tools for robustness computation. [Breach Toolbox](http://www.eecs.berkeley.edu/~donze/breach_page.html) (see [Donzé 2010b](Breach, A Toolbox for Verification and Parameter Synthesis of Hybrid Systems)) is the most similar to parasim, as parasim is built on the same theoretical basis. Another tool, which computes property-oriented robustness (in contrast to behaviour-oriented robustness), is [BIOCHAM](http://contraintes.inria.fr/BIOCHAM/) (see [Rizk2008](http://contraintes.inria.fr/~batt/publications/Rizk_et_al_CMSB08.pdf)).
 
-## Used Libraries
-_needs to be completed_
+## Employed Technology
+Parasim is developed in Java language on [Java Standard Edition 7](http://docs.oracle.com/javase/7/docs/) platform. Its configuration is stored in [XML](http://www.w3.org/TR/2008/REC-xml-20081126/).
+Models used in parasim are specified via [SBML](http://sbml.org/Main_Page) language (see Hucka 2003).
+
+Parasim uses the [JSBML](http://sbml.org/Software/JSBML) library (see Drager 2011) to load models and [GNU Octave](http://www.gnu.org/software/octave/) to simulate trajectories during experiment analysis.
+
+## Models
