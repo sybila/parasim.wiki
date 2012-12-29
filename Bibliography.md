@@ -16,7 +16,7 @@ Parasim uses the [JSBML](http://sbml.org/Software/JSBML) library (see Drager 201
 ## Models
 There are several sample [experiments](https://github.com/sybila/parasim/tree/master/experiments) in parasim distribution:
 * [**Band2012_DII-Venus_FullModel**](https://github.com/sybila/parasim/tree/master/experiments/Band2012_DII-Venus_FullModel) -- see Band 2012.
-* [**SIR**](https://github.com/sybila/parasim/tree/master/experiments/SIR-vital) -- epidemiologic introduced in Kermack 1927.
+* [**SIR**](https://github.com/sybila/parasim/tree/master/experiments/SIR-vital) -- epidemiologic model introduced in Kermack 1927.
 * [**SIR-vital**](https://github.com/sybila/parasim/tree/master/experiments/SIR-vital) -- epidemiologic SIR model with vital dynamics with constant non-specific death rates introduced in Kermack 1933.
 * [**angiogenesis**](https://github.com/sybila/parasim/tree/master/experiments/angiogenesis) -- see Karagiannis 2004
 * [**lorenz84**](https://github.com/sybila/parasim/tree/master/experiments/lorenz84) -- Lorenz system (see Lorenz2010)
