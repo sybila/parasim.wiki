@@ -14,3 +14,10 @@ Models used in parasim are specified via [SBML](http://sbml.org/Main_Page) langu
 Parasim uses the [JSBML](http://sbml.org/Software/JSBML) library (see Drager 2011) to load models and [GNU Octave](http://www.gnu.org/software/octave/) to simulate trajectories during experiment analysis.
 
 ## Models
+There are several sample [experiments](https://github.com/sybila/parasim/tree/master/experiments) in parasim distribution:
+* [**Band2012_DII-Venus_FullModel**](https://github.com/sybila/parasim/tree/master/experiments/Band2012_DII-Venus_FullModel) -- see Band 2012.
+* [**SIR**](https://github.com/sybila/parasim/tree/master/experiments/SIR-vital) -- epidemiologic introduced in Kermack 1927.
+* [**SIR-vital**](https://github.com/sybila/parasim/tree/master/experiments/SIR-vital) -- epidemiologic SIR model with vital dynamics with constant non-specific death rates introduced in Kermack 1933.
+* [**angiogenesis**](https://github.com/sybila/parasim/tree/master/experiments/angiogenesis) -- see Karagiannis 2004
+* [**lorenz84**](https://github.com/sybila/parasim/tree/master/experiments/lorenz84) -- Lorenz system (see Lorenz2010)
+* [**lotkav**](https://github.com/sybila/parasim/tree/master/experiments/lotkav) -- Lotka-Volterra predator-prey model -- see Lotka 1925 and Volterra 1926.
