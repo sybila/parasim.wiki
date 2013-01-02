@@ -40,7 +40,6 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 * [Interceptors](https://github.com/sybila/parasim/wiki/Interceptors)
 * [Lifecycle](https://github.com/sybila/parasim/wiki/Lifecycle)
 * [Logging](https://github.com/sybila/parasim/wiki/Logging)
-* <del>[Service Factory](https://github.com/sybila/parasim/wiki/Service-Factory) provides an easy way to inject instances to your objects</del>
 
 ### Extensions for Computation
  
