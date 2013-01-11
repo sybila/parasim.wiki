@@ -27,6 +27,6 @@ For more information about principles behind this tool see [Bibliography](https:
 * [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
 * [Build your own extension](https://github.com/sybila/parasim/wiki/New-Extension)
 * [XML Import and Export](https://github.com/sybila/parasim/wiki/XML-Import-and-Export)
-* [XML Import and Export](https://github.com/sybila/parasim/wiki/Extensions)
+* [Extensions](https://github.com/sybila/parasim/wiki/Extensions)
 
 ![Parasim logo](https://raw.github.com/sybila/parasim/master/docs/images/parasim-text-small-2.png)
