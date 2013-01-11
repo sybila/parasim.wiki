@@ -56,7 +56,4 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 * [Project Manager](https://github.com/sybila/parasim/wiki/Project-Manager-Extension)
 * [Progress Logger](https://github.com/sybila/parasim/wiki/Progress-Logger-Extension) provides window displaying messages.
 
-### Other Extensions
-* [Performence](https://github.com/sybila/parasim/wiki/Performence)
-
 ![Parasim logo](https://raw.github.com/sybila/parasim/master/docs/images/parasim-text-small-2.png)
