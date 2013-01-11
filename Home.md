@@ -21,7 +21,7 @@ For more information about principles behind this tool see [Bibliography](https:
 * [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
 * [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
 * [Project naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure)
-* [Build and install parasim](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim)
+* [Build parasim from source](https://github.com/sybila/parasim/wiki/Download-and-Install-Parasim)
 
 ## For Developers
 * [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
