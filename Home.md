@@ -38,7 +38,6 @@ The most of these extensions are loaded before the manager starts (the `org.sybi
 * [Enrichment](https://github.com/sybila/parasim/wiki/Enrichment) provides an easy way to decorate your classes
 * [Extension Loader](https://github.com/sybila/parasim/wiki/Extension-Loader) provides automatized loading of user defined extensions. 
 * [Interceptors](https://github.com/sybila/parasim/wiki/Interceptors)
-* [Lifecycle](https://github.com/sybila/parasim/wiki/Lifecycle)
 * [Logging](https://github.com/sybila/parasim/wiki/Logging)
 
 ### Extensions for Computation
