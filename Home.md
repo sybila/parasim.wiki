@@ -1,8 +1,16 @@
 Parasim is a tool for robustness analysis. Given a SBML model, a property and perturbation set, it computes the robustness of model over the perturbation set with respect to the property. Perturbation set consists of intervals over model parameters and initial variable values. Properties are entered in the form of signal temporal logic formulae.
 
-For more information about principles behind this tool see [Bibliography](https://github.com/sybila/parasim/wiki/bibliography).
+For more information about principles behind this tool see [Bibliography](bibliography).
 
 ![(Parasim GUI screenshot)](https://raw.github.com/sybila/parasim/master/docs/screenshots/parasim-small.png)
+
+## Acknowledgement
+Parasim was developed as a part of ongoing research at [Systems Biology Laboratory](http://sybila.fi.muni.cz) at [Faculty of Informatics Masaryk University](http://www.fi.muni.cz).
+
+Throughout 2012, the development was supported by [Program for Support of Student Research and Development Projects](http://www.fi.muni.cz/research/student_projects/) (in czech) also at Faculty of Informatics, which has in no small part contributed to the first parasim stable release as well as creation of this wiki.
+
+<center>[![(FI MU logo)](https://raw.github.com/sybila/parasim/master/docs/logos/fi.png)](http://www.fi.muni.cz)
+[![(Sybila logo)](https://raw.github.com/sybila/parasim/master/docs/logos/sybila.png)](http://sybila.fi.muni.cz)</center>
 
 ## Downloads
 
@@ -13,20 +21,20 @@ For more information about principles behind this tool see [Bibliography](https:
 | 1.0.0.M3 | [changelog] (https://github.com/sybila/parasim/issues?milestone=2&page=1&state=closed) | [Parasim CLI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-cli/1.0.0.M3/parasim-cli-1.0.0.M3-dist.jar) |
 
 ## For Users
-* [Use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
-* [Learn to use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI-Tutorial)
-* [Browse analysis results using projection plotter](https://github.com/sybila/parasim/wiki/Projection-Plotter)
+* [Use parasim GUI](Parasim-GUI)
+* [Learn to use parasim GUI](Parasim-GUI-Tutorial)
+* [Browse analysis results using projection plotter](Projection-Plotter)
 
 ### Advanced Topics
-* [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
-* [Experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)
-* [Project naming and placement conventions](https://github.com/sybila/parasim/wiki/Project-structure)
-* [Build parasim from source](https://github.com/sybila/parasim/wiki/Download-and-Build-Parasim-from-Source)
+* [Execute parasim from command line](Parasim-CLI)
+* [Experiment file format](Experiment-File-Format)
+* [Project naming and placement conventions](Project-structure)
+* [Build parasim from source](Download-and-Build-Parasim-from-Source)
 
 ## For Developers
-* [Sybila repository](https://github.com/sybila/parasim/wiki/Sybila-Repository)
-* [Build your own extension](https://github.com/sybila/parasim/wiki/New-Extension)
-* [XML Import and Export](https://github.com/sybila/parasim/wiki/XML-Import-and-Export)
-* [Extensions](https://github.com/sybila/parasim/wiki/Extensions)
+* [Sybila repository](Sybila-Repository)
+* [Build your own extension](New-Extension)
+* [XML Import and Export](XML-Import-and-Export)
+* [Extensions](Extensions)
 
 ![Parasim logo](https://raw.github.com/sybila/parasim/master/docs/images/parasim-text-small-2.png)
