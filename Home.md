@@ -7,7 +7,7 @@ For more information about principles behind this tool see [Bibliography](https:
 ## Acknowledgement
 Parasim was developed as a part of ongoing research at [Systems Biology Laboratory](http://sybila.fi.muni.cz) at [Faculty of Informatics Masaryk University](http://www.fi.muni.cz).
 
-Throughout 2012, the development was supported by [Program for Support of Student Research and Development Projects](http://www.fi.muni.cz/research/student_projects/) (in czech) also at Faculty of Informatics, which has in no small part contributed to the first parasim stable release as well as creation of this wiki.
+Throughout 2012, the development was supported by [Program for Support of Student Research and Development Projects](http://www.fi.muni.cz/research/student_projects/) (in Czech) also at Faculty of Informatics, which has in no small part contributed to the first parasim stable release as well as creation of this wiki.
 
 <center>[![(FI MU logo)](https://raw.github.com/sybila/parasim/master/docs/logos/fi.png)](http://www.fi.muni.cz)
 [![(Sybila logo)](https://raw.github.com/sybila/parasim/master/docs/logos/sybila.png)](http://sybila.fi.muni.cz)</center>
