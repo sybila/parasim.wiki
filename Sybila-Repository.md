@@ -17,7 +17,7 @@ Add the following code to `pom.xml` in your project:
     </distributionManagement>
 
 ## Deployment
-You have to have access to `anna.fi.muni.cz` server (be a member of Sybila laboratory). Open `~/.m2/settings.xml` file (on Linux) or `C:\Documents and Settings\your username\.m2\settings.xml` (on Windows, the path can't contain space character). If the file doesn't exist, create it. Copy the following text to the `settings.xml` file:
+Open `~/.m2/settings.xml` file (on Linux) or `C:\Documents and Settings\your username\.m2\settings.xml` (on Windows, the path can't contain space character). If the file doesn't exist, create it. Copy the following text to the `settings.xml` file:
 
     <server>
         <id>sybila-cloudbees-snapshots</id>
