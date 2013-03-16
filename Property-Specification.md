@@ -80,3 +80,12 @@ Temporal operators express properties about a time interval, which has to be spe
   <!-- release (formula) -->
 </until>
 ```
+
+## Signal-value Freeze Operator
+Stores the value of all variables of the signal, so that they may be used in the formula it is enclosing.
+Several values may be stored at each time, each of them with a different index.
+```xml
+<freeze index="index">
+  <!-- formula -->
+</freeze>
+```
