@@ -4,6 +4,8 @@ The concept of biological system's robustness is summarized in [Kitano 2007](htt
 
 For property specification, parasim uses _signal temporal logic_ defined in [Maler  2006](http://www-verimag.imag.fr/~maler/Papers/mitl.pdf). [Donzé 2010a](Robust satisfaction of temporal logic over real-valued signals) deals with robustness computation over formulae of this logic. Point sampling used in parasim is similar to sampling proposed in [Donzé 2007](http://www-verimag.imag.fr/~maler/Papers/sensireach.pdf).
 
+STL* is an extension of STL (Signal Temporal Logic) which defines a signal-value freeze operator (see [Dluhos 2012](http://arxiv.org/pdf/1208.3853v1.pdf).
+
 ## Related Tools
 There are several tools for robustness computation. [Breach Toolbox](http://www.eecs.berkeley.edu/~donze/breach_page.html) (see [Donzé 2010b](Breach, A Toolbox for Verification and Parameter Synthesis of Hybrid Systems)) is the most similar to parasim, as parasim is built on the same theoretical basis. Another tool, which computes property-oriented robustness (in contrast to behaviour-oriented robustness), is [BIOCHAM](http://contraintes.inria.fr/BIOCHAM/) (see [Rizk2008](http://contraintes.inria.fr/~batt/publications/Rizk_et_al_CMSB08.pdf)).
 
