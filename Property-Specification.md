@@ -89,3 +89,24 @@ Several values may be stored at each time, each of them with a different index.
   <!-- formula -->
 </freeze>
 ```
+
+## Examples
+* "In the future 5 seconds, the value of x is lesser than the value of x at this time." (i.e. a local maximum)
+```xml
+<formula xmlns="http://www.sybila.org/parasim/stl-formula">
+  <freeze index="1">
+    <globally>
+      <interval>
+        <lower type="closed">0</lower>
+        <upper type="closed">5</upper>
+      </interval>
+      <predicate>
+        <variable multiplier="1" frozen="1">x</variable>
+        <variable multiplier="-1">x</variable>
+        <greater/>
+        <value>0</value>
+      <predicate>
+    </globally>
+  </freeze>
+</formula>
+```
