@@ -26,6 +26,7 @@ Throughout 2012, the development was supported by [Program for Support of Studen
 * [Use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI)
 * [Learn to use parasim GUI](https://github.com/sybila/parasim/wiki/Parasim-GUI-Tutorial)
 * [Browse analysis results using projection plotter](https://github.com/sybila/parasim/wiki/Projection-Plotter)
+* [Specify Properties](https://github.com/sybila/parasim/wiki/Property-Specification)
 
 ### Advanced Topics
 * [Execute parasim from command line](https://github.com/sybila/parasim/wiki/Parasim-CLI)
