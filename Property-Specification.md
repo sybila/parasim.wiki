@@ -49,3 +49,34 @@ We may use the following Boolean operators:
   <!-- formula -->
 </or>
 ```
+
+## Temporal Operators
+Temporal operators express properties about a time interval, which has to be specified:
+```xml
+<interval>
+  <lower type="closed"><!-- start of the interval --></lower>
+  <upper type="closed"><!-- end of the interval --></upper>
+</interval>
+```
+* __globally__ -- the formula must be true during the whole interval
+```xml
+<globally>
+  <!-- interval -->
+  <!-- formula -->
+</globally>
+```
+* __future__ -- the formula must be true at leat at one point during the interval
+```xml
+<future>
+  <!-- interval -->
+  <!-- formula -->
+</future>
+```
+* __until__ -- the second formula (release) has to be true at some point during the interval. Furthermore, the first formula (condition) has to be true from this point (i.e. not from the start of the interval, when it is not zero) to the point where release is true.
+```xml
+<until>
+  <!-- interval -->
+  <!-- condition (formula) -->
+  <!-- release (formula) -->
+</until>
+```
