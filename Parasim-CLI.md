@@ -12,12 +12,12 @@ To launch parasim CLI, download the latest release from the [home page](https://
 
 ## Examples
 ```bash
-parasim-cli.sh -e experiment.properties
+parasim.sh -e experiment.properties
 ```
 Execute experiment described in `experiment.properties` ([see experiment file format](https://github.com/sybila/parasim/wiki/Experiment-File-Format)) and plot result.
 
 ```bash
-parasim-cli.sh -e experiment.properties -r
+parasim.sh -e experiment.properties -r
 ```
 Load result from file referenced in `experiment.properties` and plot it. Do not execute the experiment.
 **Note:** The result file must exist, i.e. the experiment has already had to be executed.
