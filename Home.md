@@ -15,8 +15,10 @@ Throughout 2012, the development was supported by [Program for Support of Studen
 
 ## Downloads
 
+
 | Version     | Changelog    | Downloads      |
 | ------      | ------       | ------         |
+| latest snapshot  | | [Parasim](http://repository-sybila.forge.cloudbees.com/snapshot/org/sybila/parasim/application/parasim/2.0.0.Final-SNAPSHOT/parasim-2.0.0.Final-20130509.173659-1-dist.jar) | 
 | 2.0.0.M2 | [changelog] (https://github.com/sybila/parasim/issues?milestone=9&state=closed) | [Parasim] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim/2.0.0.M2/parasim-2.0.0.M2-dist.jar) |
 | 2.0.0.M1 | [changelog] (https://github.com/sybila/parasim/issues?milestone=8&state=closed) | [Parasim] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim/2.0.0.M1/parasim-2.0.0.M1-dist.jar) |
 | 1.0.0.Final | [changelog] (https://github.com/sybila/parasim/issues?milestone=3&page=1&state=closed) | [Parasim CLI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-cli/1.0.0.Final/parasim-cli-1.0.0.Final-dist.jar), [Parasim GUI] (http://repository-sybila.forge.cloudbees.com/release/org/sybila/parasim/application/parasim-gui/1.0.0.Final/parasim-gui-1.0.0.Final-dist.jar) |
