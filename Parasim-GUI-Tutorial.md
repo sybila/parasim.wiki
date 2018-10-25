@@ -42,7 +42,7 @@ When you hover over them, you may find out, what they mean (note, 5 is itial val
 | outbreak5   | `F[1,5](I>5)`  | sometime between 1 s and 5 s there are more than 5 infected  |
 | outbreakM50 | `F[1,5](I>50)` | sometime between 1 s and 5 s there are more than 50 infected |
 
-Select the first property and click "Use". It should appear in the "Experiment" panel (upper right corner of project manager window). If it does not, we will correct it later.
+Select the first property and click "Use". It should appear in the "Experiment" panel (upper left corner of project manager window). If it does not, we will correct it later.
 
 ## Create Simulation Configuration
 Next, let us have a look at the "Simulation" panel (lower left corner of the project manager window).
